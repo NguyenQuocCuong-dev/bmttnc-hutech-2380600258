@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>560</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Hash Algorithms</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_title">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>15</y>
+      <width>400</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+    <property name="text">
+     <string>HASH ALGORITHMS</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_input">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>65</y>
+      <width>150</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Input Text:</string>
+    </property>
+   </widget>
+   <widget class="QTextEdit" name="txt_input">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>90</y>
+      <width>720</width>
+      <height>110</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="group_algorithm">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>215</y>
+      <width>720</width>
+      <height>70</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Select Algorithm</string>
+    </property>
+    <widget class="QRadioButton" name="rb_md5_lib">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>30</y>
+       <width>130</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>MD5 (Library)</string>
+     </property>
+     <property name="checked">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="rb_md5_custom">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>30</y>
+       <width>135</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>MD5 (Custom)</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="rb_sha256">
+     <property name="geometry">
+      <rect>
+       <x>310</x>
+       <y>30</y>
+       <width>105</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>SHA-256</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="rb_sha3">
+     <property name="geometry">
+      <rect>
+       <x>435</x>
+       <y>30</y>
+       <width>125</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>SHA-3 (256)</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="rb_blake2">
+     <property name="geometry">
+      <rect>
+       <x>580</x>
+       <y>30</y>
+       <width>120</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>BLAKE2b</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="btn_hash">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>302</y>
+      <width>130</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Hash</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_copy">
+    <property name="geometry">
+     <rect>
+      <x>185</x>
+      <y>302</y>
+      <width>110</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Copy</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_clear">
+    <property name="geometry">
+     <rect>
+      <x>310</x>
+      <y>302</y>
+      <width>110</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Clear</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_output">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>352</y>
+      <width>180</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Hash Output (Hex):</string>
+    </property>
+   </widget>
+   <widget class="QTextEdit" name="txt_output">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>378</y>
+      <width>720</width>
+      <height>120</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
