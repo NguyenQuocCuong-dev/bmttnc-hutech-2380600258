@@ -9,7 +9,7 @@ def main():
     with open("data.txt", "w") as file:
         file.write(encoded_string)
 
-    print("Đã mã hóa và ghi vào tệp data.txt")
+    print("Đã mã hóa và ghi vào tệp data.txt\n")
 
 if __name__ == "__main__":
     main()

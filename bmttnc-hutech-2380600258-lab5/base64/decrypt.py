@@ -8,7 +8,7 @@ def main():
         decoded_bytes = base64.b64decode(encoded_string)
         decoded_string = decoded_bytes.decode("utf-8")
 
-        print("Chuỗi sau khi giải mã:", decoded_string)
+        print("Chuỗi sau khi giải mã:\n", decoded_string)
     except Exception as e:
         print("Lỗi:", e)
 
