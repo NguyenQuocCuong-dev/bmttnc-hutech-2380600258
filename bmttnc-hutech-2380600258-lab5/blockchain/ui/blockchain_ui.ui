@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Blockchain Simulator</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_title">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>15</y>
+      <width>500</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+    <property name="text">
+     <string>BLOCKCHAIN SIMULATOR</string>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="group_transaction">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>60</y>
+      <width>720</width>
+      <height>85</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Add Transaction</string>
+    </property>
+    <widget class="QLabel" name="label_sender">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>36</y>
+       <width>55</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Sender:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txt_sender">
+     <property name="geometry">
+      <rect>
+       <x>78</x>
+       <y>34</y>
+       <width>130</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Alice</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_receiver">
+     <property name="geometry">
+      <rect>
+       <x>220</x>
+       <y>36</y>
+       <width>65</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Receiver:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txt_receiver">
+     <property name="geometry">
+      <rect>
+       <x>288</x>
+       <y>34</y>
+       <width>130</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Bob</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_amount">
+     <property name="geometry">
+      <rect>
+       <x>430</x>
+       <y>36</y>
+       <width>58</width>
+       <height>24</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Amount:</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="txt_amount">
+     <property name="geometry">
+      <rect>
+       <x>490</x>
+       <y>34</y>
+       <width>75</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>10</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="btn_add_tx">
+     <property name="geometry">
+      <rect>
+       <x>580</x>
+       <y>31</y>
+       <width>125</width>
+       <height>34</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Add Tx</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="btn_mine">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>160</y>
+      <width>160</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Mine New Block</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_validate">
+    <property name="geometry">
+     <rect>
+      <x>215</x>
+      <y>160</y>
+      <width>150</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Validate Chain</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="btn_reset">
+    <property name="geometry">
+     <rect>
+      <x>380</x>
+      <y>160</y>
+      <width>130</width>
+      <height>34</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Reset Chain</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_pending">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>208</y>
+      <width>250</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Pending Transactions:</string>
+    </property>
+   </widget>
+   <widget class="QTextEdit" name="txt_pending">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>232</y>
+      <width>720</width>
+      <height>75</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_chain">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>318</y>
+      <width>250</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Blockchain Blocks:</string>
+    </property>
+   </widget>
+   <widget class="QTextEdit" name="txt_chain">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>342</y>
+      <width>720</width>
+      <height>200</height>
+     </rect>
+    </property>
+    <property name="readOnly">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
